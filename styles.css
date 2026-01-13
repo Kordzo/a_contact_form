@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #a4f4f4;
+}
+
+h2 {
+  margin: 20px auto;
+  text-align: center;
+  color: #f4f4f4;
+}
+
+.form-container {
+  margin: 50px auto;
+  padding: 20px 0;
+  min-width: 400px;
+  width: 500px;
+  max-width: 600px;
+  height: 70vh;
+  border: 2px solid rgba(0, 255, 0, 0.5);
+  border-radius: 20px;
+  background-color: #222;
+  font-family: Arial, san-serif;
+}
+
+input {
+  display: block;
+  border: 1px;
+  border-radius: 6px;
+  width: 80%;
+  margin: 0 auto;
+  color: #f4f4f4;
+  font-size: 1.1em;
+}
+
+label {
+  display: block;
+  border: 1px;
+  width: 80%;
+  border-radius: 6px;
+  text-align: center;
+  padding-bottom: 1em; 
+  margin: 0 auto;
+  color: #f4f4f4;
+  font-size: 1.1em;
+}
+
+textarea {
+  display: block;
+  border: 1px;
+  border-radius: 6px;
+  width: 80%;
+  margin: 0 auto;
+  color: #f4f4f4;
+  font-size: 1.1em;
+}
+
+input, textarea {
+  padding: 0.2em 0 0.2em 0.5em;
+  margin-top: 0.5em;
+  width: 80%;
+  color: #1b1b32;
+}
+
+button {
+  width: 100px;
+  height: 30px;
+  border: 1px;
+  border-radius: 30px;
+  background-color: rgba(20, 50, 200, 0.5);
+  color:  #f4f4f4;
+  font-size: 1.2em;
+  display: block;
+  margin: 0 auto;
+}
+
+button:hover {
+  background-color: rgba(20, 255, 200, 0.5);
+}
+button:active {
+  background-color: rgba(200, 50, 200, 0.5);
+  color: rgba(20, 74, 50, 0.9);
+}
+
+input:invalid, textarea:invalid {
+  border: 3px solid rgba(240, 20, 10, 0.5);
+}
+
+input:valid, textarea:valid {
+  border: 3px solid rgba(0, 200, 10, 0.5);
+}
+
+input:active, textarea:active {
+  border: 3px solid rgba(10, 10, 200, 0.5);
+}
